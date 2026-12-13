@@ -57,3 +57,4 @@ pre{background:#1f2a2e;color:#dcebe8;padding:16px 18px;border-radius:12px;overfl
 .steps{list-style:none;counter-reset:s;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:16px 0}
 .steps li{counter-increment:s;font:13px system-ui,sans-serif;background:var(--accent-soft);color:var(--accent);padding:6px 12px;border-radius:999px}
 .steps li::before{content:counter(s) ". ";font-weight:700}
+.ico{font-size:26px;margin-bottom:8px}
