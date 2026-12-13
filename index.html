@@ -27,7 +27,18 @@ h1{font-size:clamp(38px,6vw,56px);line-height:1.1;margin:0 0 18px;font-weight:70
 .btn.primary{background:var(--accent);color:#fff}
 .btn.ghost{color:var(--accent)}
 .avatar{width:200px;height:200px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#7fb8b1);display:grid;place-items:center;color:#fff;font-size:64px;letter-spacing:.04em;box-shadow:0 12px 30px rgba(31,111,107,.25)}
-.avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 22%}
+.avatar{background:var(--accent-soft);padding:5px}
+.funfacts{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;transition:transform .2s,box-shadow .2s}
+.fact:hover{transform:translateY(-4px) rotate(-.6deg);box-shadow:0 10px 24px rgba(31,111,107,.15)}
+.fact .big{font-size:34px;font-weight:700;color:var(--accent);line-height:1.1;display:block}
+.fact p{margin:6px 0 0;font-size:15px;color:var(--muted);line-height:1.55}
+.neuron{display:block;width:100%;max-width:520px;margin:0 auto 8px}
+.pulse{stroke-dasharray:6 10;animation:flow 2.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-32}}
+.sub{font:15px system-ui,sans-serif;color:var(--muted);margin:-12px 0 22px}
+@media(prefers-reduced-motion:reduce){.pulse{animation:none}.fact{transition:none}}
 section{padding:56px 0;border-top:1px solid var(--line)}
 h2{font-size:28px;margin:0 0 22px}
 p{margin:0 0 16px}
@@ -43,23 +54,22 @@ p{margin:0 0 16px}
 .news li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
 .news time{font:600 13px system-ui,sans-serif;color:var(--accent);padding-top:3px}
 footer{padding:40px 0 60px;border-top:1px solid var(--line);font:14px system-ui,sans-serif;color:var(--muted)}
-@media(max-width:700px){.hero{grid-template-columns:1fr;padding-top:48px}.avatar{order:-1;width:140px;height:140px;font-size:44px}.grid2{grid-template-columns:1fr}nav ul{gap:14px}.news li{grid-template-columns:1fr;gap:2px}}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding-top:48px}.avatar{order:-1;width:140px;height:140px;font-size:44px}.grid2{grid-template-columns:1fr}.funfacts{grid-template-columns:1fr}nav ul{gap:14px}.news li{grid-template-columns:1fr;gap:2px}}
 </style>
 </head>
 <body>
 <nav><div class="wrap"><strong>Sadaf Hamidy</strong>
-<ul><li><a href="#about">About</a></li><li><a href="#research">Research</a></li><li><a href="#beyond">Beyond the lab</a></li><li><a href="#news">News</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+<ul><li><a href="#about">About</a></li><li><a href="#research">Research</a></li><li><a href="#neuro">Neuro nerd</a></li><li><a href="#beyond">Beyond the lab</a></li><li><a href="#news">News</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
 
 <main class="wrap">
 <header class="hero">
 <div>
 <p class="eyebrow">Biology researcher · Boston</p>
 <h1>I study how neurons decide what to become.</h1>
-<p class="lead">I'm an undergraduate at UMass Boston working with fruit flies to understand how RNA splicing shapes the nervous system.</p>
+<p class="lead">I'm an undergraduate at UMass Boston working with fruit flies to understand how RNA splicing shapes the nervous system. I plan to pursue a PhD in neuroscience.</p>
 <div class="btns"><a class="btn primary" href="#research">See my research</a><a class="btn ghost" href="#contact">Get in touch</a></div>
 </div>
-<!-- To use a photo, replace the initials with: <img src="photo.jpg" alt="Sadaf Hamidy"> -->
-<div class="avatar" aria-label="Sadaf Hamidy">SH</div>
+<div class="avatar"><img src="photo.jpg" alt="Portrait of Sadaf Hamidy"></div>
 </header>
 
 <section id="about">
@@ -98,6 +108,29 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font:14px system-ui,
 </article>
 </div>
 </div>
+</section>
+
+<section id="neuro">
+<h2>Why I'm a neuro nerd</h2>
+<p class="sub">A few things that make me happy every single day.</p>
+<svg class="neuron" viewBox="0 0 520 120" role="img" aria-label="A neuron sending a signal along its axon">
+<g stroke="#1f6f6b" stroke-width="3" stroke-linecap="round" fill="none">
+<path d="M60 60 L18 22M60 60 L12 62M60 60 L22 102M60 60 L40 10"/>
+<path d="M120 60 H470" stroke-width="4"/>
+<path class="pulse" d="M120 60 H470" stroke="#7fb8b1" stroke-width="4"/>
+<path d="M470 60 L505 28M470 60 L508 62M470 60 L502 96"/>
+</g>
+<circle cx="90" cy="60" r="30" fill="#dcebe8" stroke="#1f6f6b" stroke-width="3"/>
+<circle cx="90" cy="60" r="10" fill="#1f6f6b"/>
+<g fill="#fff" stroke="#1f6f6b" stroke-width="2"><rect x="190" y="50" width="46" height="20" rx="10"/><rect x="262" y="50" width="46" height="20" rx="10"/><rect x="334" y="50" width="46" height="20" rx="10"/></g>
+</svg>
+<div class="funfacts">
+<div class="fact"><span class="big">86 billion</span><p>neurons in a human brain, and no two are exactly alike. I want to know how each one gets its identity.</p></div>
+<div class="fact"><span class="big">38,016</span><p>different versions of a single fly gene, Dscam1, can be made by alternative splicing. One gene, tens of thousands of outcomes. This is why I love splicing.</p></div>
+<div class="fact"><span class="big">~140,000</span><p>neurons in a fruit fly brain, the size of a poppy seed, and every connection has now been mapped. Tiny brain, huge insights.</p></div>
+<div class="fact"><span class="big">Fly brain, human lessons</span><p>Many genes that cause human brain disease have fly versions, so my tiny flies help us understand big problems.</p></div>
+</div>
+<p style="margin-top:24px">Favorite thought of the day: your neurons are rewriting how they read their own genes while you read this sentence.</p>
 </section>
 
 <section id="beyond">
