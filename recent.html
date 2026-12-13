@@ -14,16 +14,30 @@
 <section style="border-top:0;padding-top:72px">
 <p class="eyebrow">Recent work</p>
 <h1 style="font-size:clamp(34px,5vw,46px)">What I've been up to lately</h1>
-<p class="lead">A running log of my latest projects. My bioinformatics work will be shared here and on <a href="https://github.com/sadafhmd107">GitHub</a>.</p>
+<p class="lead">A running log of my latest projects. My bioinformatics work is shared here and on <a href="https://github.com/sadafhmd107">GitHub</a>.</p>
 <div class="btns"><a class="btn primary" href="https://github.com/sadafhmd107">View my GitHub</a></div>
 </section>
 
 <section>
 <h2>Bioinformatics</h2>
-<div class="card soon">
-<h3>Code and analyses coming soon</h3>
-<p class="meta">Posting to GitHub</p>
-<p>I'm preparing RNA-seq analyses from my fruit fly work in the Ray Laboratory, starting with quality assessment of sequencing reads using FastQC on UMass Boston's Unity computing cluster. Notebooks, scripts, and write ups will appear here as they're ready.</p>
+<div class="card">
+<h3>RNA-seq Bioinformatics Workflow</h3>
+<p class="meta">Linux, SLURM, FastQC, Kallisto, R · Educational examples</p>
+<p>A walkthrough of how I'm building computational biology skills for RNA-seq analysis on a high performance computing cluster. It follows the path a paired-end dataset takes, from raw reads to a first look at the data.</p>
+<ol class="steps">
+<li>Paired-end FASTQ files</li>
+<li>FastQC quality checks</li>
+<li>Kallisto transcript quantification</li>
+<li>Transcript expression matrix</li>
+<li>Exploratory PCA in R</li>
+</ol>
+<p>The repo has example scripts for FastQC, Kallisto, a SLURM batch job, and a PCA on simulated data. They are teaching examples written to run on public or simulated data, not scripts from the lab, and no private research data is included.</p>
+<div class="btns"><a class="btn primary" href="https://github.com/sadafhmd107/RNA-seq-Bioinformatics-Workflow">View the repo on GitHub</a></div>
+</div>
+<div class="card soon" style="margin-top:18px">
+<h3>Up next</h3>
+<p class="meta">Currently learning</p>
+<p>MultiQC reports, differential expression with DESeq2, alternative splicing analysis, and reproducible workflows.</p>
 </div>
 </section>
 

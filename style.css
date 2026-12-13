@@ -54,3 +54,6 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font:14px system-ui,
 .timeline h3{margin:2px 0 6px;font-size:20px}
 .soon{border-style:dashed;background:transparent}
 pre{background:#1f2a2e;color:#dcebe8;padding:16px 18px;border-radius:12px;overflow:auto;font-size:14px;line-height:1.5}
+.steps{list-style:none;counter-reset:s;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:16px 0}
+.steps li{counter-increment:s;font:13px system-ui,sans-serif;background:var(--accent-soft);color:var(--accent);padding:6px 12px;border-radius:999px}
+.steps li::before{content:counter(s) ". ";font-weight:700}
