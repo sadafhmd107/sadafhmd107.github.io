@@ -62,3 +62,5 @@ pre{background:#1f2a2e;color:#dcebe8;padding:16px 18px;border-radius:12px;overfl
 .proj{margin:0;display:grid;gap:10px}
 .proj dt{font:600 12px system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0}
 .proj dd{margin:0 0 4px;font-size:16px;line-height:1.6}
+.fact h3{margin:0 0 6px;font-size:20px;color:var(--accent)}
+.fact h3+p{font-size:16px;color:var(--ink);margin:0}
